@@ -4,6 +4,26 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("assets/fonts/ibm-plex-mono/regular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("assets/fonts/ibm-plex-mono/bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("assets/fonts/ibm-plex-mono/italic.woff2") format("woff2");
+  font-style: italic;
+  font-display: swap;
+}
+
 :root {
   --ink: #1b1a42;
   --edge: #201c48;
@@ -22,7 +42,7 @@ body {
   background: #101130 url("assets/stars.png") repeat;
   background-size: 640px 606px;
   color: var(--ink);
-  font: 18px/1.55 Arial, sans-serif;
+  font: 18px/1.55 "IBM Plex Mono", var(--mono);
   margin: 0;
   padding: clamp(24px, 6vh, 68px) 24px;
 }
