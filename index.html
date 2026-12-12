@@ -1,181 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sergio Thoumi</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
-        .tab-content {
-            display: none;
-        }
-        .tab-content.active {
-            display: block;
-            animation: fadeIn 0.5s ease-in-out;
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .tab-link.active {
-            border-bottom-color: #334155; /* slate-700 */
-            color: #0f172a; /* slate-900 */
-            font-weight: 600;
-        }
-        .publication-entry {
-            transition: transform 0.2s ease-in-out;
-        }
-        .publication-entry:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111234">
+  <meta name="description" content="Sergio Thoumi, pre-doctoral research assistant working on graph algorithms in static and streaming settings.">
+  <title>Sergio Thoumi</title>
+  <link rel="icon" href="assets/icons/star.png">
+  <link rel="preload" href="assets/fonts/jersey-10.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body class="bg-slate-50 text-slate-700">
+<body>
+  <div class="page">
+    <header>
+      <h1>Sergio Thoumi</h1>
+      <p>Research Assistant</p>
+    </header>
 
-    <div class="container mx-auto max-w-5xl px-4 py-12 md:py-20">
+    <nav aria-label="Main">
+      <a href="#about"><img src="assets/icons/home.png" alt="">About Me</a>
+      <a href="#publications"><img src="assets/icons/books.png" alt="">Publications</a>
+      <a href="#quotes"><img src="assets/icons/quotes.png" alt="">Favorite Quotes</a>
+      <a href="#facts"><img src="assets/icons/bulb.png" alt="">Facts</a>
+    </nav>
 
-        <header class="text-center mb-16">
-            <h1 class="text-4xl md:text-5xl font-bold text-slate-900 tracking-tight">Sergio Thoumi</h1>
-            <p class="text-lg text-slate-600 mt-3">Research Assistant</p>
-        </header>
+    <main>
+      <section id="about">
+        <div>
+          <h2><img src="assets/icons/star.png" alt="">About Me</h2>
+          <p>I am a pre-doctoral research assistant who is broadly interested in algorithm design and computational complexity. My current and past work spans graph algorithms, classical complexity theory (i.e., <span class="term">NP-hardness</span>), and parameterized complexity.</p>
+          <p>My current work revolves around fast and/or efficient graph algorithms in both static and streaming settings.</p>
+        </div>
+        <img class="computer" src="assets/workstation.png" alt="A vintage computer displaying a graph, beside a stack of books and a coffee mug." width="132" height="99">
+      </section>
 
-        <main>
-            <div class="border-b border-slate-200 mb-8">
-                <nav class="flex -mb-px space-x-8" aria-label="Tabs">
-                    <a href="#" id="tab-about" class="tab-link active shrink-0 border-b-2 border-transparent px-1 pb-4 text-base font-medium text-slate-500 hover:border-slate-400 hover:text-slate-800">
-                        About Me
-                    </a>
-                    <a href="#" id="tab-publications" class="tab-link shrink-0 border-b-2 border-transparent px-1 pb-4 text-base font-medium text-slate-500 hover:border-slate-400 hover:text-slate-800">
-                        Publications
-                    </a>
-                    <a href="#" id="tab-quotes" class="tab-link shrink-0 border-b-2 border-transparent px-1 pb-4 text-base font-medium text-slate-500 hover:border-slate-400 hover:text-slate-800">
-                        Favorite Quotes
-                    </a>
-                    <a href="#" id="tab-facts" class="tab-link shrink-0 border-b-2 border-transparent px-1 pb-4 text-base font-medium text-slate-500 hover:border-slate-400 hover:text-slate-800">
-                        Facts
-                    </a>
-                    <!-- Link updated to the full URL -->
-                    <a href="https://sergiothoumi.github.io/graph_editor.html" target="_blank" rel="noopener noreferrer" class="tab-link shrink-0 border-b-2 border-transparent px-1 pb-4 text-base font-medium text-slate-500 hover:border-slate-400 hover:text-slate-800">
-                        Graph to LaTeX
-                    </a>
-                </nav>
-            </div>
+      <section id="publications">
+        <h2><img src="assets/icons/books.png" alt="">Selected Publications &amp; Preprints</h2>
+        <h3>2025</h3>
+        <ul>
+          <li>
+            <h4>On the Complexity of Claw-Free Vertex Splitting</h4>
+            <p>Faisal N Abu-Khzam, Sergio Thoumi</p>
+            <a href="https://arxiv.org/abs/2506.06044" target="_blank" rel="noopener noreferrer">arXiv:2506.06044</a>
+          </li>
+          <li>
+            <h4>On the Complexity of 2-club Cluster Editing with Vertex Splitting</h4>
+            <p>Faisal N. Abu-Khzam, Tom Davot, Lucas Isenmann, Sergio Thoumi</p>
+            <a href="https://arxiv.org/abs/2411.04846" target="_blank" rel="noopener noreferrer">arXiv:2411.04846</a>
+            <span class="venue">Published in COCOON 2025</span>
+          </li>
+        </ul>
 
-            <!-- The announcement box is now a separate element below the About Me section -->
-            <div id="content-about" class="tab-content active">
-                <div class="bg-white p-8 rounded-lg shadow-sm border border-slate-200/60">
-                    <h2 class="text-3xl font-bold text-slate-800 mb-5">About Me</h2>
-                    <p class="text-slate-700 leading-relaxed text-base">
-                        I am a pre-doctoral research assistant who is broadly interested in algorithm design and computational complexity. My current and past work spans graph algorithms, classical complexity theory (i.e., NP-hardness), and parameterized complexity. I am actively seeking a research internship where I can either deepen my expertise in these areas or explore new directions. In particular, I am looking to get into fast graph algorithms, dynamic algorithms, and approximation algorithms. I plan to apply to PhD programs for the Fall 2026 cycle.
-                    </p>
-                </div>
-                 <!-- Announcement updated with the new sentence -->
-                <div class="bg-green-100 border-l-4 border-green-500 text-green-700 p-4 rounded-md mt-8">
-                    <p>Check out the <a href="https://sergiothoumi.github.io/graph_editor.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">Graph to LaTeX</a> tool where you can draw a graph and get its corresponding TikZ code. This was initially inspired by the app of Dr. Edouard Bonnet which you can check out <a href="https://perso.ens-lyon.fr/edouard.bonnet/trigraph.html" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:underline font-medium">here</a>. The tool was entirely "vibe coded."</p>
-                </div>
-            </div>
+        <h3>2024</h3>
+        <ul>
+          <li>
+            <h4>Correlation Clustering with Overlap: a Heuristic Graph Editing Approach</h4>
+            <p>Faisal N. Abu-Khzam, Lucas Isenmann, Sergio Thoumi</p>
+            <a href="https://arxiv.org/abs/2412.02704" target="_blank" rel="noopener noreferrer">arXiv:2412.02704</a>
+          </li>
+        </ul>
+      </section>
 
-            <div id="content-publications" class="tab-content">
-                 <div class="bg-white p-8 rounded-lg shadow-sm border border-slate-200/60">
-                    <h2 class="text-3xl font-bold text-slate-800 mb-8">Selected Publications & Pre-prints</h2>
-                    <div class="mb-10">
-                        <h3 class="text-2xl font-semibold text-slate-700 mb-5 pb-2 border-b border-slate-200">2025</h3>
-                        <ul class="space-y-4">
-                            <li>
-                                <p class="font-semibold text-slate-800 text-lg">On the Complexity of Claw-Free Vertex Splitting</p>
-                                <p class="text-sm text-slate-600 mt-1">Faisal N Abu-Khzam, Sergio Thoumi</p>
-                                <a href="https://arxiv.org/abs/2506.06044" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-600 hover:underline">arXiv preprint arXiv:2506.06044</a>
-                            </li>
-                             <li>
-                                <p class="font-semibold text-slate-800 text-lg">On the Complexity of 2-club Cluster Editing with Vertex Splitting</p>
-                                <p class="text-sm text-slate-600 mt-1">Faisal N. Abu-Khzam, Tom Davot, Lucas Isenmann, Sergio Thoumi</p>
-                                <a href="https://arxiv.org/abs/2411.04846" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-600 hover:underline">arXiv preprint arXiv:2411.04846</a>
-                                <p class="text-sm font-medium text-green-700 bg-green-100 inline-block px-2 py-0.5 rounded-full mt-2">Published in COCOON 2025</p>
-                            </li>
-                        </ul>
-                    </div>
-                    <div>
-                        <h3 class="text-2xl font-semibold text-slate-700 mb-5 pb-2 border-b border-slate-200">2024</h3>
-                        <ul class="space-y-4">
-                            <li>
-                                <p class="font-semibold text-slate-800 text-lg">Correlation Clustering with Overlap: a Heuristic Graph Editing Approach</p>
-                                <p class="text-sm text-slate-600 mt-1">Faisal N. Abu-Khzam, Lucas Isenmann, Sergio Thoumi</p>
-                                <a href="https://arxiv.org/abs/2412.02704" target="_blank" rel="noopener noreferrer" class="text-sm text-blue-600 hover:underline">arXiv preprint arXiv:2412.02704</a>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
+      <section id="quotes">
+        <h2><img src="assets/icons/quotes.png" alt="">Favorite Quotes</h2>
+        <blockquote>
+          <p>“If I feel unhappy, I do mathematics to become happy. If I am happy, I do mathematics to keep happy.”</p>
+          <cite>Alfréd Rényi</cite>
+        </blockquote>
+        <blockquote>
+          <p>“If I could prove by logic that you would die in five minutes, I should be sorry you were going to die, but my sorrow would be very much mitigated by pleasure in the proof.”</p>
+          <cite>GH Hardy to Bertrand Russell</cite>
+        </blockquote>
+        <blockquote>
+          <p>“You know, for a mathematician, he did not have enough imagination. But he has become a poet, and now he is fine.”</p>
+          <cite>David Hilbert about one of his ex-students</cite>
+        </blockquote>
+        <blockquote>
+          <p>“When we talk mathematics, we may be discussing a secondary language built on the primary language of the nervous system.”</p>
+          <cite>John von Neumann</cite>
+        </blockquote>
+        <blockquote>
+          <p>“Perhaps I could best describe my experience of doing mathematics in terms of entering a dark mansion. One goes into the first room, and it’s dark, completely dark. One stumbles around bumping into the furniture, and gradually, you learn where each piece of furniture is, and finally, after six months or so, you find the light switch. You turn it on, and suddenly, it’s all illuminated. You can see exactly where you were. Then you move into the next room and spend another six months in the dark.”</p>
+          <cite>Andrew Wiles</cite>
+        </blockquote>
+        <blockquote>
+          <p>“It is not the knowledge but the learning, not the possessing, but the earning, not the being there but the getting there, which gives us the greatest pleasure.”</p>
+          <cite>Carl Friedrich Gauss</cite>
+        </blockquote>
+        <blockquote>
+          <p>“In theory, there is no difference between theory and practice. In practice, there is.”</p>
+          <cite>Yogi Berra</cite>
+        </blockquote>
+      </section>
 
-            <div id="content-quotes" class="tab-content">
-                <div class="bg-white p-8 rounded-lg shadow-sm border border-slate-200/60">
-                    <h2 class="text-3xl font-bold text-slate-800 mb-8">Favorite Quotes</h2>
-                    <div class="space-y-8">
-                        <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"If I feel unhappy, I do mathematics to become happy. If I am happy, I do mathematics to keep happy."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- Alfréd Rényi</span></cite></blockquote>
-                        <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"If I could prove by logic that you would die in five minutes, I should be sorry you were going to die, but my sorrow would be very much mitigated by pleasure in the proof."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- GH Hardy to Bertrand Russell</span></cite></blockquote>
-                        <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"You know, for a mathematician, he did not have enough imagination. But he has become a poet, and now he is fine."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- David Hilbert about one of his ex-students</span></cite></blockquote>
-                        <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"When we talk mathematics, we may be discussing a secondary language built on the primary language of the nervous system."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- John von Neumann</span></cite></blockquote>
-                        <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"Perhaps I could best describe my experience of doing mathematics in terms of entering a dark mansion. One goes into the ﬁrst room, and it’s dark, completely dark. One stumbles around bumping into the furniture, and gradually, you learn where each piece of furniture is, and ﬁnally, after six months or so, you ﬁnd the light switch. You turn it on, and suddenly, it’s all illuminated. You can see exactly where you were. Then you move into the next room and spend another six months in the dark."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- Andrew Wiles</span></cite></blockquote>
-                         <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"It is not the knowledge but the learning, not the possessing, but the earning, not the being there but the getting there, which gives us the greatest pleasure."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- Carl Friedrich Gauss</span></cite></blockquote>
-                        <blockquote class="relative p-6 text-lg italic border-l-4 bg-slate-100 text-slate-600 border-slate-500"><p class="mb-4">"In theory, there is no difference between theory and practice. In practice, there is."</p><cite class="flex items-center"><span class="text-base not-italic font-semibold text-slate-700">- Yogi Berra</span></cite></blockquote>
-                    </div>
-                </div>
-            </div>
+      <section id="facts">
+        <h2><img src="assets/icons/bulb.png" alt="">Facts</h2>
+        <p>In this page, I will include a list of my favorite Math and Computer Science facts.</p>
+        <blockquote>
+          <p>A split graph can be recognized from its degree sequence.</p>
+          <cite>Merris, R. (2003). Split graphs. <i>European Journal of Combinatorics</i>, <i>24</i>(4), 413–430.</cite>
+        </blockquote>
+      </section>
 
-            <div id="content-facts" class="tab-content">
-                <div class="bg-white p-8 rounded-lg shadow-sm border border-slate-200/60">
-                    <h2 class="text-3xl font-bold text-slate-800 mb-8">Facts</h2>
-                    <p class="text-slate-700 leading-relaxed text-base mb-6">In this page, I will include a list of my favorite Math and Computer Science facts.</p>
-                    <div class="space-y-6">
-                        <div class="p-6 bg-slate-100 rounded-lg">
-                            <p class="text-lg text-slate-800">A split graph can be recognized from its degree sequence.</p>
-                            <p class="text-sm text-slate-600 mt-2">Merris, R. (2003). Split graphs. <i>European Journal of Combinatorics</i>, <i>24</i>(4), 413-430.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <section class="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title"><img src="assets/icons/mail.png" alt="">Contact Information</h2>
+        <address>
+          <span>sergio dot thoumi at lau dot edu</span>
+          <span>thoumisergio at gmail dot com</span>
+        </address>
+      </section>
+    </main>
 
-        </main>
-
-        <footer class="mt-20 pt-8 border-t border-slate-200 text-center text-slate-600">
-             <h3 class="text-xl font-semibold mb-5 text-slate-800">Contact Information</h3>
-            <div class="flex flex-col md:flex-row justify-center items-center space-y-2 md:space-y-0 md:space-x-6 text-base">
-                <span class="font-mono text-slate-700">sergio dot thoumi at lau dot edu</span>
-                <span class="text-slate-300 hidden md:inline">|</span>
-                <span class="font-mono text-slate-700">thoumisergio at gmail dot com</span>
-            </div>
-        </footer>
-
-    </div>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const tabs = document.querySelectorAll('.tab-link');
-            const tabContents = document.querySelectorAll('.tab-content');
-
-            tabs.forEach(tab => {
-                // Only add click listeners to tabs that are meant to switch content
-                if (tab.id) {
-                    tab.addEventListener('click', function(event) {
-                        event.preventDefault();
-
-                        tabs.forEach(t => t.classList.remove('active'));
-                        tabContents.forEach(c => c.classList.remove('active'));
-
-                        const targetContentId = 'content-' + this.id.split('-')[1];
-                        document.getElementById(targetContentId).classList.add('active');
-                        this.classList.add('active');
-                    });
-                }
-            });
-        });
-    </script>
-
+    <footer>
+      <a href="#"><img src="assets/icons/globe.png" alt="">sergiothoumi.github.io</a>
+      <span>Thanks for visiting! <img src="assets/icons/heart.png" alt=""></span>
+    </footer>
+  </div>
 </body>
 </html>
